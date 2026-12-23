@@ -1,0 +1,6 @@
+version : 2
+
+sources:
+  - name: netflix-dbt-project
+    tables:
+      - name: r_movies
